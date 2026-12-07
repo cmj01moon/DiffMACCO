@@ -1,0 +1,31 @@
+{
+  "name": "zeroshot_clip",
+  "source": "clip",
+  "weights": "/data/cmj01moon/repos/DiffMACCO/checkpoints/openai/ViT-L-14.pt",
+  "zero_shot": true,
+  "metrics": {
+    "fashioniq/dress": {
+      "R@10": 2.280614774417452,
+      "R@50": 8.973723351512147
+    },
+    "fashioniq/shirt": {
+      "R@10": 5.299313052011776,
+      "R@50": 13.052011776251227
+    },
+    "fashioniq/toptee": {
+      "R@10": 4.844467108618052,
+      "R@50": 13.20754716981132
+    },
+    "circo/all": {
+      "mAP@5": 1.5045454545454546,
+      "mAP@10": 1.6513818027210885,
+      "mAP@25": 2.0586002992354877,
+      "mAP@50": 2.328811558960569
+    },
+    "fashioniq/average": {
+      "R@10": 4.141464978349093,
+      "R@50": 11.7444274325249
+    }
+  },
+  "seconds": 3287.4324893951416
+}

@@ -1,0 +1,13 @@
+name,benchmark,category,metric,value
+diffcomp_macco_l14,fashioniq,dress,R@10,19.137332672285574
+diffcomp_macco_l14,fashioniq,dress,R@50,40.30738720872583
+diffcomp_macco_l14,fashioniq,shirt,R@10,22.620215897939158
+diffcomp_macco_l14,fashioniq,shirt,R@50,39.20510304219823
+diffcomp_macco_l14,fashioniq,toptee,R@10,24.47730749617542
+diffcomp_macco_l14,fashioniq,toptee,R@50,43.4982151963284
+diffcomp_macco_l14,circo,all,mAP@5,14.802651515151513
+diffcomp_macco_l14,circo,all,mAP@10,15.30807007146293
+diffcomp_macco_l14,circo,all,mAP@25,16.531961135245574
+diffcomp_macco_l14,circo,all,mAP@50,17.110905721120318
+diffcomp_macco_l14,fashioniq,average,R@10,22.07828535546672
+diffcomp_macco_l14,fashioniq,average,R@50,41.003568482417485

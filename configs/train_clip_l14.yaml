@@ -1,0 +1,82 @@
+{
+  "implementation_revision": 3,
+  "paper_choices": {
+    "slerp_features": "raw",
+    "slerp_parallel": "linear_limit",
+    "slerp_antipodal": "error_interior",
+    "slerp_eps": 1e-06,
+    "mask_backward": "continuous_key_gate_then_st_gumbel",
+    "mask_class": "first_is_removed",
+    "dac_maximum": "preserved_only",
+    "empty_preserved": "global_only",
+    "empty_removed": "zero_difference_loss",
+    "set_membership_backward": "st_weighted_quotient_clamp_count_at_one",
+    "loss_batch_reduction": "per_sample_mean",
+    "salient_argmax": "first_tie_no_gradient",
+    "visual_ft_location": "last_blocks",
+    "target_features": "no_stop_gradient",
+    "phrase_spans": "nested_np_vp_pp_exact_text_deduplicated"
+  },
+  "backbone": {
+    "source": "clip",
+    "architecture": "ViT-L-14",
+    "checkpoint": "/data/cmj01moon/repos/DiffMACCO/checkpoints/openai/ViT-L-14.pt",
+    "identifier": "openai",
+    "sha256": "b8cca3fd41ae0c99ba7e8951adf17d267cdb84cd88be6f7c2e0eca1737a03836",
+    "ignored_checkpoint_prefixes": []
+  },
+  "data": {
+    "manifest": "/data/cmj01moon/datasets/cc3m_subset/manifest.jsonl",
+    "phrases": "/data/cmj01moon/datasets/cc3m_subset/phrases.json",
+    "workers": 0
+  },
+  "finetune": {
+    "visual_blocks": 12,
+    "text_blocks": 12,
+    "visual_final_ln": false,
+    "text_final_ln": false,
+    "visual_projection": false,
+    "text_projection": false,
+    "logit_scale": false
+  },
+  "css": {
+    "size": 4,
+    "chunk_size": 64
+  },
+  "psm": {
+    "rho": 0.7,
+    "scale_init": 1,
+    "bias_init": 0
+  },
+  "dac": {
+    "rho_base": 0.8,
+    "phi": 0.4
+  },
+  "temperature": {
+    "start": 1,
+    "end": 0.1,
+    "anneal_fraction": 0.5,
+    "shared": true
+  },
+  "training": {
+    "epochs": 1,
+    "batch_size": 16,
+    "optimizer": "AdamW",
+    "lr": 1e-06,
+    "weight_decay": 5e-05,
+    "seed": 42,
+    "amp": false,
+    "gradient_checkpointing": true,
+    "drop_last": true
+  },
+  "runtime": {
+    "device": "cuda",
+    "allow_server_paths": true,
+    "output_dir": "/local_datasets/cmj01moon/diffmacco_runs/diffcomp_clip_l14/train"
+  },
+  "evaluation": {
+    "fashioniq_split": "Original-Split",
+    "batch_size": 32,
+    "query_chunk_size": 32
+  }
+}

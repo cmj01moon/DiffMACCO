@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+work/
+logs/
+checkpoints/
+*.pt
+*.pth
+runs_local/
+*.sqlite3
+outputs/

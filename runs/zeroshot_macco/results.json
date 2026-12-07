@@ -1,0 +1,31 @@
+{
+  "name": "zeroshot_macco",
+  "source": "macco",
+  "weights": "/data/cmj01moon/repos/MACCO/checkpoints/MACCO-CLIP-ViT-L-14.pt",
+  "zero_shot": true,
+  "metrics": {
+    "fashioniq/dress": {
+      "R@10": 12.245909766980665,
+      "R@50": 30.540406544372832
+    },
+    "fashioniq/shirt": {
+      "R@10": 15.701668302257115,
+      "R@50": 29.489695780176643
+    },
+    "fashioniq/toptee": {
+      "R@10": 16.216216216216218,
+      "R@50": 32.5344212136665
+    },
+    "circo/all": {
+      "mAP@5": 12.573106060606062,
+      "mAP@10": 12.712897254861542,
+      "mAP@25": 14.195211624377116,
+      "mAP@50": 14.783751888867467
+    },
+    "fashioniq/average": {
+      "R@10": 14.721264761817999,
+      "R@50": 30.854841179405327
+    }
+  },
+  "seconds": 3330.0565371513367
+}

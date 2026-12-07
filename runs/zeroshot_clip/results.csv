@@ -1,0 +1,13 @@
+name,benchmark,category,metric,value
+zeroshot_clip,fashioniq,dress,R@10,2.280614774417452
+zeroshot_clip,fashioniq,dress,R@50,8.973723351512147
+zeroshot_clip,fashioniq,shirt,R@10,5.299313052011776
+zeroshot_clip,fashioniq,shirt,R@50,13.052011776251227
+zeroshot_clip,fashioniq,toptee,R@10,4.844467108618052
+zeroshot_clip,fashioniq,toptee,R@50,13.20754716981132
+zeroshot_clip,circo,all,mAP@5,1.5045454545454546
+zeroshot_clip,circo,all,mAP@10,1.6513818027210885
+zeroshot_clip,circo,all,mAP@25,2.0586002992354877
+zeroshot_clip,circo,all,mAP@50,2.328811558960569
+zeroshot_clip,fashioniq,average,R@10,4.141464978349093
+zeroshot_clip,fashioniq,average,R@50,11.7444274325249
